@@ -2,20 +2,12 @@
   "title": "抱乙子幼科指掌遺藁（Baoyizi you ke zhi zhang yi gao）普林斯頓大學東亞圖書館藏 TC91/2877",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24724094",
-  "version": "0.1.0",
+  "doi": "10.5281/zenodo.24733344",
+  "version": "0.1.1",
   "historical_author": null,
   "historical_editor": null,
   "publication_date": "2026-12-02",
   "source": "https://catalog.princeton.edu/catalog/9939238033506421",
-  "iiif": [
-    "https://figgy.princeton.edu/concern/scanned_resources/00a91b2b-4e3d-4cf5-b835-002f902f19a3/manifest",
-    "https://figgy.princeton.edu/concern/scanned_resources/c258e79f-8eb0-409a-9cdd-531f2b8a0856/manifest",
-    "https://figgy.princeton.edu/concern/scanned_resources/48cf0eba-93e1-4fe0-b7f3-6a2e174aa4d0/manifest",
-    "https://figgy.princeton.edu/concern/scanned_resources/290d938d-a3fb-4864-a390-9dc4629539ff/manifest",
-    "https://figgy.princeton.edu/concern/scanned_resources/91ba39e0-2bd1-43b2-9d5f-a503b71ae69b/manifest",
-    "https://figgy.princeton.edu/concern/scanned_resources/4af0a0f5-15d9-4c14-9209-db51c7353660/manifest"
-  ],
   "source_sha256": "3c8a9489e0233dc71bb89b94487f327db4f8791010abfbbe2a7dddbfe8ab9d31",
   "coverage": {
     "frames": 352,
@@ -24763,17 +24755,8 @@
             {
               "id": "L01",
               "kind": "body",
-              "text": "痛嗜臥一便如常眼□□手足無力慢驚久#「眼」下二字墨淡，末筆與直界混雜",
-              "marks": [
-                {
-                  "after": 34,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "痛嗜臥一便如常眼□□手足無力慢驚久",
+              "marks": [],
               "uncertainties": [
                 {
                   "after": 8,
@@ -24782,6 +24765,10 @@
                 {
                   "after": 9,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「眼」下二字墨淡，末筆與直界混雜。"
                 }
               ]
             },
@@ -25315,21 +25302,16 @@
             {
               "id": "L09",
               "kind": "body",
-              "text": "右㕮咀水煎服要□退熱用角尖磨冲#「要」後字左緣被紙損覆，似用",
-              "marks": [
-                {
-                  "after": 30,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "右㕮咀水煎服要□退熱用角尖磨冲",
+              "marks": [],
               "uncertainties": [
                 {
                   "after": 7,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "「要」後字左緣被紙損覆，似用。"
                 }
               ]
             },
@@ -26306,7 +26288,7 @@
             {
               "id": "R01",
               "kind": "body",
-              "text": "甘草桔梗#「二」「四」下被紙影擋住，不能確認數量單位或有無同義字",
+              "text": "甘草桔梗",
               "marks": [
                 {
                   "after": 2,
@@ -26323,17 +26305,14 @@
                   "position": "inline",
                   "certainty": "seen",
                   "ink": "black"
-                },
-                {
-                  "after": 32,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
                 }
               ],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": null,
+                  "reason": "「二」「四」下被紙影擋住，不能確認數量單位或有無同義字。"
+                }
+              ]
             },
             {
               "id": "R02",
@@ -26803,21 +26782,16 @@
             {
               "id": "L10",
               "kind": "label",
-              "text": "幼科卷二五□#葉碼末墨團，前後應為八，尚不足直接確認一字",
-              "marks": [
-                {
-                  "after": 28,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "幼科卷二五□",
+              "marks": [],
               "uncertainties": [
                 {
                   "after": 5,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "葉碼末墨團，前後應為八，尚不足直接確認一字。"
                 }
               ]
             }
@@ -27046,21 +27020,16 @@
             {
               "id": "L12",
               "kind": "label",
-              "text": "幼科卷二五□#葉碼下末疊墨，前後為五九而一字留疑",
-              "marks": [
-                {
-                  "after": 24,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "幼科卷二五□",
+              "marks": [],
               "uncertainties": [
                 {
                   "after": 5,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "葉碼下末疊墨，前後為五九而一字留疑。"
                 }
               ]
             }
@@ -28201,21 +28170,16 @@
             {
               "id": "L10",
               "kind": "label",
-              "text": "幼科卷二六□#葉碼末字被墨壓，前後疑四",
-              "marks": [
-                {
-                  "after": 19,
-                  "kind": "source-stop",
-                  "form": "墨圈",
-                  "position": "right",
-                  "certainty": "seen",
-                  "ink": "black"
-                }
-              ],
+              "text": "幼科卷二六□",
+              "marks": [],
               "uncertainties": [
                 {
                   "after": 5,
                   "reason": "原圖缺損或草體筆畫未定"
+                },
+                {
+                  "after": null,
+                  "reason": "葉碼末字被墨壓，前後疑四。"
                 }
               ]
             }
@@ -38753,14 +38717,14 @@
             {
               "id": "L05",
               "kind": "byline",
-              "text": "中極朝陽氏錄",
+              "text": "中樞朝陽氏錄",
               "marks": [],
               "uncertainties": []
             },
             {
               "id": "L06",
               "kind": "byline",
-              "text": "曾孫",
+              "text": "曾至孫",
               "marks": [],
               "uncertainties": []
             },
@@ -38788,19 +38752,14 @@
             {
               "id": "L10",
               "kind": "small-note",
-              "text": "□效方",
+              "text": "剛毅勇",
               "marks": [],
-              "uncertainties": [
-                {
-                  "after": 0,
-                  "reason": "原圖缺損或草體筆畫未定"
-                }
-              ]
+              "uncertainties": []
             },
             {
               "id": "L11",
               "kind": "byline",
-              "text": "謹",
+              "text": "讀",
               "marks": [],
               "uncertainties": []
             },
@@ -38821,7 +38780,7 @@
             {
               "id": "L14",
               "kind": "seal",
-              "text": "□□□□",
+              "text": "□",
               "marks": [],
               "uncertainties": [
                 {
@@ -38829,20 +38788,8 @@
                   "reason": "原圖缺損或草體筆畫未定"
                 },
                 {
-                  "after": 1,
-                  "reason": "原圖缺損或草體筆畫未定"
-                },
-                {
-                  "after": 2,
-                  "reason": "原圖缺損或草體筆畫未定"
-                },
-                {
-                  "after": 3,
-                  "reason": "原圖缺損或草體筆畫未定"
-                },
-                {
                   "after": null,
-                  "reason": "近右下朱色方印，印面磨淡，字形待辨。"
+                  "reason": "近右下朱色方印，印面磨淡，字形與字數待辨。"
                 }
               ]
             },
@@ -38860,7 +38807,7 @@
             }
           ],
           "observations": [
-            "卷四首葉及「驚症門」類目。曾孫位以下四短列細字由右往左登錄；重疊處各字未滿確定。"
+            "卷四首葉及「驚症門」類目。曾至孫位與末字讀，以卷三同組署名對照回核。"
           ]
         }
       ],
@@ -62122,6 +62069,14 @@
       ],
       "limitations": []
     }
+  ],
+  "iiif": [
+    "https://figgy.princeton.edu/concern/scanned_resources/00a91b2b-4e3d-4cf5-b835-002f902f19a3/manifest",
+    "https://figgy.princeton.edu/concern/scanned_resources/c258e79f-8eb0-409a-9cdd-531f2b8a0856/manifest",
+    "https://figgy.princeton.edu/concern/scanned_resources/48cf0eba-93e1-4fe0-b7f3-6a2e174aa4d0/manifest",
+    "https://figgy.princeton.edu/concern/scanned_resources/290d938d-a3fb-4864-a390-9dc4629539ff/manifest",
+    "https://figgy.princeton.edu/concern/scanned_resources/91ba39e0-2bd1-43b2-9d5f-a503b71ae69b/manifest",
+    "https://figgy.princeton.edu/concern/scanned_resources/4af0a0f5-15d9-4c14-9209-db51c7353660/manifest"
   ],
   "source_manifests": [
     {
