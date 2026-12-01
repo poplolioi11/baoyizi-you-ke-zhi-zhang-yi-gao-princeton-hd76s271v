@@ -2,8 +2,8 @@
   "title": "抱乙子幼科指掌遺藁（Baoyizi you ke zhi zhang yi gao）普林斯頓大學東亞圖書館藏 TC91/2877",
   "creator": "Chu, Chen-Yu",
   "orcid": "https://orcid.org/0009-0003-9738-6914",
-  "doi": "10.5281/zenodo.24733344",
-  "version": "0.1.1",
+  "doi": "10.5281/zenodo.24733389",
+  "version": "0.1.2",
   "historical_author": null,
   "historical_editor": null,
   "publication_date": "2026-12-02",
@@ -38724,9 +38724,14 @@
             {
               "id": "L06",
               "kind": "byline",
-              "text": "曾至孫",
+              "text": "曾至",
               "marks": [],
-              "uncertainties": []
+              "uncertainties": [
+                {
+                  "after": 2,
+                  "reason": "原欄上下兩個大字，夾四列小字署名。右側的「孫」已在 L04，既有補字移除。"
+                }
+              ]
             },
             {
               "id": "L07",
@@ -38752,7 +38757,7 @@
             {
               "id": "L10",
               "kind": "small-note",
-              "text": "剛毅勇",
+              "text": "剛毅方",
               "marks": [],
               "uncertainties": []
             },
